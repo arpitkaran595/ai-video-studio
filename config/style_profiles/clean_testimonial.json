@@ -1,0 +1,80 @@
+{
+  "profile_id": "clean_testimonial",
+  "name": "Clean Professional Testimonial Mode",
+  "version": "1.0.0",
+  "description": "Restrained, elegant documentary and case-study style. Preserves natural emotional pacing, employs clean sentence-case subtitles in a translucent pill, minimal lower-third branding, and gentle acoustic sound mixing.",
+  "pacing": {
+    "target_avg_shot_duration_sec": 6.0,
+    "max_shot_duration_sec": 12.0,
+    "min_shot_duration_sec": 3.0,
+    "cuts_per_minute_target": 10.0,
+    "speech_tightening": {
+      "enabled": true,
+      "min_pause_to_trim_seconds": 0.60,
+      "breath_margin_seconds": 0.35,
+      "min_trim_duration_seconds": 0.20
+    },
+    "punch_in_zooms": {
+      "enabled": false,
+      "continuous_slow_push_enabled": true,
+      "max_scale_factor": 1.04,
+      "duration_sec": 10.0
+    }
+  },
+  "typography": {
+    "font_family": "Inter, SF Pro Display, Roboto, sans-serif",
+    "font_weight": 600,
+    "font_size_pt": 48,
+    "casing": "Sentence case",
+    "placement_y_pct": 82.0,
+    "text_color": "#FFFFFF",
+    "highlight_color_primary": null,
+    "highlight_color_secondary": null,
+    "outline_stroke_px": 0.0,
+    "background_pill": {
+      "enabled": true,
+      "color": "rgba(12, 16, 24, 0.70)",
+      "padding_px": 14,
+      "border_radius_px": 12
+    },
+    "animation_style": "SMOOTH_PHRASE_FADE",
+    "words_per_batch": 6,
+    "scale_overshoot": 1.00
+  },
+  "motion_graphics": {
+    "compositing_mode": "SINGLE_LAYER_AUTHENTIC",
+    "enable_speaker_rvm_cutout": false,
+    "global_background_treatment": {
+      "enabled": false
+    },
+    "liquid_glass_cards": {
+      "enabled": false
+    },
+    "lower_third_nameplate": {
+      "enabled": true,
+      "style": "MINIMAL_EDITORIAL",
+      "placement_y_pct": 75.0,
+      "duration_sec": 4.5
+    },
+    "interstitials": {
+      "enabled": false
+    }
+  },
+  "sound_design": {
+    "target_sfx_density_per_sec": 0.1,
+    "master_loudness_lufs": -16.0,
+    "max_true_peak_dbfs": -1.0,
+    "loudness_range_lra": 5.0,
+    "events": {
+      "lower_third_entrance": "sfx_gentle_whoosh.wav"
+    },
+    "music_ducking": {
+      "base_gain_db": -22.0,
+      "ducked_gain_db": -26.0,
+      "attack_ms": 30,
+      "release_ms": 500,
+      "spectral_carve_center_hz": 1800,
+      "spectral_carve_cut_db": -2.0
+    }
+  }
+}

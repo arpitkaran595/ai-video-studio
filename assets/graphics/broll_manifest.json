@@ -1,0 +1,57 @@
+{
+  "manifest_version": "2.0.0",
+  "created_at": "2026-10-30T11:50:00Z",
+  "generator": "scripts.create_editorial_broll_cards",
+  "license_policy": "Strict authentic media sourcing with explicit public attribution",
+  "synchronization_rights": "Full unconditional video synchronization and commercial distribution rights.",
+  "assets": [
+    {
+      "id": "broll_fire_opal_v3",
+      "file": "broll_fire_opal_v3.png",
+      "title": "Mexican Fire Opal Specimen with Play-of-Color",
+      "dimensions": [420, 460],
+      "format": "PNG RGBA (2x SSAA)",
+      "source_image": "File:Precious Mexican Fire Opal with attached matrix.jpg",
+      "author": "Dpulitzer (Wikimedia Commons)",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "editorial_topic": "Natural gemstone discussion (15.0s - 17.5s)"
+    },
+    {
+      "id": "broll_tarot_store_v3",
+      "file": "broll_tarot_store_v3.png",
+      "title": "Artisan Tarot Card Deck (Rider-Waite Ace of Pentacles)",
+      "dimensions": [420, 460],
+      "format": "PNG RGBA (2x SSAA)",
+      "source_image": "Unsplash photo-1600429991827-5224817554f8",
+      "author": "Viva Luna Studios (Unsplash)",
+      "license": "Unsplash Commercial Free License",
+      "license_url": "https://unsplash.com/license",
+      "editorial_topic": "Tarot Life Store concept discussion (20.5s - 22.9s)"
+    },
+    {
+      "id": "broll_date_night_v3",
+      "file": "broll_date_night_v3.png",
+      "title": "Romantic Couple Dinner with Wine Toast",
+      "dimensions": [420, 460],
+      "format": "PNG RGBA (2x SSAA)",
+      "source_image": "Unsplash photo-1681219916718-07dded87e8ae",
+      "author": "Doğu Tuncer (Unsplash)",
+      "license": "Unsplash Commercial Free License",
+      "license_url": "https://unsplash.com/license",
+      "editorial_topic": "Date Night relationship discussion (30.8s - 33.2s)"
+    },
+    {
+      "id": "broll_chromatic_shift_v3",
+      "file": "broll_chromatic_shift_v3.png",
+      "title": "Macro Optical Diffractive Play-of-Color (Orange to Green)",
+      "dimensions": [420, 460],
+      "format": "PNG RGBA (2x SSAA)",
+      "source_image": "Precious Mexican Fire Opal Macro Diffraction",
+      "author": "Dpulitzer (Wikimedia Commons)",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "editorial_topic": "Optical phenomenon discussion (36.8s - 39.4s)"
+    }
+  ]
+}

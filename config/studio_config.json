@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project_name": "AI Video Studio",
+  "version": "0.1.0",
+  "workflow": {
+    "require_user_approval_before_render": true,
+    "preserve_original_media": true,
+    "generate_proxies_for_analysis": true,
+    "emit_edit_manifest": true
+  },
+  "video_defaults": {
+    "target_resolution": {
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "description": "Standard vertical video format (Reels, Shorts, TikTok)"
+    },
+    "fps": 30,
+    "video_codec": "libx264",
+    "video_profile": "high",
+    "pixel_format": "yuv420p",
+    "crf": 20,
+    "audio_codec": "aac",
+    "audio_bitrate_kbps": 192,
+    "audio_sample_rate_hz": 48000
+  },
+  "preview_settings": {
+    "preview_resolution": {
+      "width": 540,
+      "height": 960,
+      "aspect_ratio": "9:16"
+    },
+    "preview_fps": 30,
+    "preview_crf": 28,
+    "preview_audio_bitrate_kbps": 96
+  },
+  "hardware_acceleration": {
+    "nvenc_enabled": false,
+    "nvenc_reason": "NVIDIA T400 driver 596.86 does not meet FFmpeg 9.0.2 minimum NVENC API version (requires 610.00+). Kept disabled as safe CPU fallback until driver update.",
+    "cpu_threads": 8,
+    "cpu_preset": "medium"
+  },
+  "typography_and_captions": {
+    "preferred_font": "Poppins-SemiBold",
+    "fallback_font": "Arial",
+    "font_size_pt": 48,
+    "primary_color": "#FFFFFF",
+    "outline_color": "#000000",
+    "outline_width": 3,
+    "animation_style": "pop_in_word_sync"
+  },
+  "export_targets": {
+    "mp4_deliverable": true,
+    "premiere_pro_xml": true,
+    "after_effects_jsx": true
+  },
+  "storage_paths": {
+    "raw_inputs": "media/raw_inputs",
+    "references": "media/references",
+    "proxies": "media/proxies",
+    "exports": "media/exports",
+    "jobs": "jobs",
+    "templates": "templates"
+  }
+}

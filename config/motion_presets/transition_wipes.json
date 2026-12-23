@@ -1,0 +1,20 @@
+{
+  "preset_id": "transition_wipes",
+  "name": "Transition & Camera Reframing Suite",
+  "types": {
+    "camera_punch_in": {
+      "scale": 1.25,
+      "settle_frames": 2,
+      "micro_shake_px": 2.0
+    },
+    "split_screen_wipe": {
+      "duration_sec": 0.45,
+      "seam_width_px": 1.5,
+      "seam_color": "#E8C888"
+    },
+    "occlusion_wipe": {
+      "traveling_matte": "NATURAL_OBJECT_EDGE",
+      "feather_px": 8
+    }
+  }
+}

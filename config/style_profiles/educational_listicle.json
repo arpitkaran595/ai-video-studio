@@ -1,0 +1,60 @@
+{
+  "profile_id": "educational_listicle",
+  "name": "Educational Listicle & Tech Presentation Mode",
+  "version": "1.0.0",
+  "description": "High-utility digital product walkthrough modeled on Reference 3. Features corner narrator PiP, 3D browser mockups, animated cursor clicks, step completion progress meters, and dynamic karaoke highlight boxes.",
+  "pacing": {
+    "target_avg_section_duration_sec": 6.5,
+    "internal_micro_event_interval_sec": 1.2,
+    "speech_tightening": {
+      "enabled": true,
+      "min_pause_to_trim_seconds": 0.35,
+      "breath_margin_seconds": 0.12
+    }
+  },
+  "typography": {
+    "font_family": "Impact, Poppins Black, Montserrat ExtraBold, sans-serif",
+    "font_weight": 900,
+    "font_size_pt": 64,
+    "casing": "UPPERCASE",
+    "placement_y_pct": 70.0,
+    "text_color": "#FFFFFF",
+    "highlight_color_primary": "#FFE600",
+    "highlight_box_style": {
+      "color": "#FFE600",
+      "text_color_inside": "#000000",
+      "border_radius_px": 8
+    },
+    "animation_style": "KARAOKE_BOUNCING_BOX"
+  },
+  "motion_graphics": {
+    "speaker_corner_pip": {
+      "enabled": true,
+      "position": "LOWER_RIGHT",
+      "scale_pct": 35.0,
+      "border_radius_px": 24,
+      "drop_shadow": true
+    },
+    "browser_mockup_3d": {
+      "enabled": true,
+      "perspective_tilt_deg": 8.0,
+      "animated_cursor": true,
+      "ripple_click_fx": true
+    },
+    "step_progress_meter": {
+      "enabled": true,
+      "position": "TOP_LEFT",
+      "counter_style": "STEP_OF_TOTAL"
+    }
+  },
+  "sound_design": {
+    "target_sfx_density_per_sec": 1.6,
+    "master_loudness_lufs": -14.5,
+    "events": {
+      "ui_click": "sfx_mouse_click.wav",
+      "money_stat": "sfx_ka_ching_coin.wav",
+      "emoji_reveal": "sfx_pop_bubble.wav",
+      "portal_transition": "sfx_digital_swoosh.wav"
+    }
+  }
+}

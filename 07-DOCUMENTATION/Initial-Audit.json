@@ -1,0 +1,500 @@
+{
+  "metadata": {
+    "task": "AI Video Studio - Pre-Installation Audit",
+    "timestamp": "2026-11-17T14:30:00+05:30",
+    "audit_mode": "READ_ONLY_AUDIT",
+    "host_os": "Windows 11 Pro 64-bit"
+  },
+  "hardware": {
+    "os": {
+      "caption": "Microsoft Windows 11 Pro",
+      "version": "10.0.26200",
+      "build": "26200",
+      "architecture": "64-bit"
+    },
+    "cpu": {
+      "model": "11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz",
+      "physical_cores": 8,
+      "logical_processors": 16
+    },
+    "ram": {
+      "total_gb": 32.0,
+      "type": "DDR4"
+    },
+    "gpu": {
+      "model": "NVIDIA T400 4GB",
+      "architecture": "Turing (TU117)",
+      "cuda_cores": 384,
+      "dedicated_vram_mb": 4096,
+      "dedicated_vram_gb": 4.0,
+      "driver_version": "596.86",
+      "cuda_version_supported": "13.2",
+      "hardware_encoder": "NVENC (Turing)"
+    },
+    "storage": [
+      {
+        "drive": "C:",
+        "total_gb": 475.99,
+        "used_gb": 365.56,
+        "free_gb": 110.43,
+        "percent_free": 23.2
+      },
+      {
+        "drive": "D:",
+        "total_gb": 931.49,
+        "used_gb": 713.45,
+        "free_gb": 218.04,
+        "percent_free": 23.4
+      }
+    ]
+  },
+  "runtimes": {
+    "python": [
+      {
+        "scope": "PATH Default",
+        "version": "3.11.9",
+        "executable": "C:\\Users\\arpitkaran\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+        "working": true
+      },
+      {
+        "scope": "Python Launcher Default",
+        "version": "3.12.10",
+        "executable": "C:\\Users\\arpitkaran\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "working": true
+      },
+      {
+        "scope": "Miniconda Base",
+        "version": "3.14.9 (Conda 26.9.4)",
+        "executable": "D:\\AI\\miniconda3\\python.exe",
+        "working": true
+      },
+      {
+        "scope": "AI-Video-Studio .venv",
+        "version": "3.12.10",
+        "executable": "D:\\Documents\\AI-Video-Studio\\.venv\\Scripts\\python.exe",
+        "working": true
+      },
+      {
+        "scope": "OpenVoice .env",
+        "version": "3.9.23",
+        "executable": "D:\\AI\\OpenVoice\\env\\python.exe",
+        "working": true
+      },
+      {
+        "scope": "Pinokio FaceFusion .env",
+        "version": "3.10.18",
+        "executable": "C:\\pinokio\\api\\facefusion-pinokio.git\\.env\\python.exe",
+        "working": true
+      }
+    ],
+    "nodejs": {
+      "version": "v24.20.0",
+      "executable": "C:\\Users\\arpitkaran\\AppData\\Local\\Microsoft\\WinGet\\Packages\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\node-v24.20.0-win-x64\\node.exe",
+      "npm_version": "11.19.0",
+      "npx_version": "11.19.0",
+      "corepack_version": "0.35.0",
+      "working": true,
+      "execution_policy_warning": "PowerShell execution policy blocks npm.ps1; must invoke npm.cmd or npx.cmd"
+    },
+    "git": {
+      "version": "2.56.0.windows.4 (MinGit)",
+      "executable": "C:\\Users\\arpitkaran\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Git.MinGit_Microsoft.Winget.Source_8wekyb3d8bbwe\\cmd\\git.exe",
+      "working": true
+    }
+  },
+  "software_inventory": [
+    {
+      "tool": "Blender",
+      "status": "Installed",
+      "version": "5.2.3 LTS (hash: e13b728c6880, 2026-10-22)",
+      "executable": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true,
+        "detected_devices": [
+          "NVIDIA T400 4GB (CUDA)",
+          "NVIDIA T400 4GB (OPTIX)"
+        ],
+        "verified": true
+      }
+    },
+    {
+      "tool": "FFmpeg",
+      "status": "Installed",
+      "version": "9.0.2-full_build (Gyan.dev)",
+      "executable": "C:\\Users\\arpitkaran\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true,
+        "methods": [
+          "cuda",
+          "dxva2",
+          "d3d11va",
+          "d3d12va",
+          "opencl",
+          "vulkan",
+          "amf",
+          "qsv"
+        ],
+        "encoders": [
+          "h264_nvenc",
+          "hevc_nvenc",
+          "av1_nvenc"
+        ],
+        "verified_dry_run": true
+      }
+    },
+    {
+      "tool": "FFprobe",
+      "status": "Installed",
+      "version": "9.0.2-full_build (Gyan.dev)",
+      "executable": "C:\\Users\\arpitkaran\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffprobe.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": false,
+        "notes": "N/A for probe"
+      }
+    },
+    {
+      "tool": "Remotion",
+      "status": "Installed (Local Project Only)",
+      "version": "4.0.539 (@remotion/cli, remotion, @remotion/renderer, @remotion/player)",
+      "executable": "D:\\Documents\\AI-Video-Studio\\web_studio\\node_modules\\.bin\\remotion.cmd",
+      "working": true,
+      "global_cli_installed": false,
+      "gpu_acceleration": {
+        "supported": true,
+        "current_state": "Software only rasterization by default in headless Chrome; requires explicit Chrome flags (--gl=angle --use-angle=d3d11 --enable-gpu) to activate GPU"
+      }
+    },
+    {
+      "tool": "HyperFrames",
+      "status": "Missing (CLI Not Installed)",
+      "version": "None (npm registry version: 0.9.59)",
+      "executable": "None",
+      "working": false,
+      "skills_present": true,
+      "notes": "Skills exist in 3 directory trees, but local package and CLI binary are missing"
+    },
+    {
+      "tool": "Google Chrome",
+      "status": "Installed",
+      "version": "157.0.8103.79",
+      "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true
+      }
+    },
+    {
+      "tool": "Microsoft Edge",
+      "status": "Installed",
+      "version": "157.0.4341.60",
+      "executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true
+      }
+    },
+    {
+      "tool": "ImageMagick",
+      "status": "Missing",
+      "version": "None",
+      "executable": "None",
+      "working": false,
+      "notes": "convert.exe in System32 is Windows NTFS drive tool, not ImageMagick"
+    },
+    {
+      "tool": "Adobe Premiere Pro 2025",
+      "status": "Installed",
+      "version": "25.2.3",
+      "executable": "C:\\Program Files\\Adobe\\Adobe Premiere Pro 2025\\Adobe Premiere Pro.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true,
+        "mercury_playback_engine": "CUDA"
+      }
+    },
+    {
+      "tool": "Adobe After Effects 2025",
+      "status": "Installed",
+      "version": "25.2.2 (aerender.exe 25.2.2x2)",
+      "executable": "C:\\Program Files\\Adobe\\Adobe After Effects 2025\\Support Files\\aerender.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true,
+        "mercury_gpu": "CUDA / Direct3D"
+      }
+    },
+    {
+      "tool": "Adobe Media Encoder 2025",
+      "status": "Installed",
+      "version": "25.2.0",
+      "executable": "C:\\Program Files\\Adobe\\Adobe Media Encoder 2025\\Adobe Media Encoder.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true,
+        "cuda": true
+      }
+    },
+    {
+      "tool": "Maxon Cinema 4D 2025",
+      "status": "Installed",
+      "version": "2025.1.2",
+      "executable": "C:\\Program Files\\Maxon Cinema 4D 2025\\Cinema 4D.exe",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true,
+        "redshift": true
+      }
+    },
+    {
+      "tool": "AutoSubs",
+      "status": "Installed",
+      "version": "3.11.0",
+      "executable": "C:\\Users\\arpitkaran\\AppData\\Local\\AutoSubs\\autosubs.exe",
+      "working": true,
+      "notes": "Automatic speech-to-subtitles tool for DaVinci Resolve & Premiere"
+    },
+    {
+      "tool": "whisper.cpp (CLI)",
+      "status": "Installed",
+      "version": "1.9.5",
+      "executable": "D:\\Documents\\Antigravity-Lyric-Videos\\whisper\\whisper-cli.exe",
+      "working": true,
+      "models_present": [
+        "D:\\Documents\\Antigravity-Lyric-Videos\\models\\ggml-large-v3.bin (3.09 GB)"
+      ],
+      "gpu_acceleration": {
+        "supported": true,
+        "notes": "CUDA/OpenVINO supported via command-line flags"
+      }
+    },
+    {
+      "tool": "faster-whisper (Python)",
+      "status": "Installed in AI-Video-Studio .venv",
+      "version": "1.2.1",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": false,
+        "notes": "Runs in CPU mode; requires ctranslate2 CUDA wheels"
+      }
+    },
+    {
+      "tool": "OpenVoice V2 & MeloTTS",
+      "status": "Installed in D:\\AI\\OpenVoice\\env",
+      "version": "MeloTTS 0.1.2 / OpenVoice V2 (PyTorch 2.5.1+cu121)",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true,
+        "device": "NVIDIA T400 4GB (CUDA)",
+        "verified": true
+      },
+      "checkpoints_present": [
+        "checkpoints_v2/converter/checkpoint.pth (131 MB)",
+        "11 base speaker embeddings"
+      ]
+    },
+    {
+      "tool": "Windows Built-in Speech (SAPI5 & OneCore)",
+      "status": "Installed",
+      "voices": [
+        "Microsoft David Desktop",
+        "Microsoft Zira Desktop",
+        "Microsoft Mark (OneCore)"
+      ],
+      "working": true,
+      "gpu_acceleration": {
+        "supported": false,
+        "notes": "CPU-only local synthesis"
+      }
+    },
+    {
+      "tool": "Piper TTS",
+      "status": "Missing",
+      "working": false
+    },
+    {
+      "tool": "Edge-TTS",
+      "status": "Missing in project venv",
+      "working": false
+    },
+    {
+      "tool": "FaceFusion (Pinokio)",
+      "status": "Installed in C:\\pinokio",
+      "version": "Python 3.10.18, ONNX Runtime 1.22.0",
+      "working": true,
+      "gpu_acceleration": {
+        "supported": true,
+        "providers": [
+          "TensorrtExecutionProvider",
+          "CUDAExecutionProvider",
+          "CPUExecutionProvider"
+        ]
+      }
+    },
+    {
+      "tool": "VLC Media Player",
+      "status": "Installed",
+      "version": "3.0.23",
+      "executable": "C:\\Program Files\\VideoLAN\\VLC\\vlc.exe",
+      "working": true
+    }
+  ],
+  "skills_audit": {
+    "global_skills_dir": "C:\\Users\\arpitkaran\\.gemini\\config\\skills",
+    "total_skills_count": 1988,
+    "video_domain_skills_count": 111,
+    "legacy_skills_dir": "C:\\Users\\arpitkaran\\.gemini\\antigravity\\skills (4 skills)",
+    "shared_skills_dir": "C:\\Users\\arpitkaran\\.agents\\skills (7 skills)",
+    "workspace_skills_dir": "None configured",
+    "duplicate_skills": [
+      {
+        "name": "hyperframes",
+        "locations": [
+          "C:\\Users\\arpitkaran\\.agents\\skills\\hyperframes",
+          "C:\\Users\\arpitkaran\\.gemini\\antigravity\\skills\\hyperframes",
+          "C:\\Users\\arpitkaran\\.gemini\\config\\skills\\hyperframes"
+        ]
+      },
+      {
+        "name": "hyperframes-cli",
+        "locations": [
+          "C:\\Users\\arpitkaran\\.agents\\skills\\hyperframes-cli",
+          "C:\\Users\\arpitkaran\\.gemini\\antigravity\\skills\\hyperframes-cli",
+          "C:\\Users\\arpitkaran\\.gemini\\config\\skills\\hyperframes-cli"
+        ]
+      },
+      {
+        "name": "hyperframes-registry",
+        "locations": [
+          "C:\\Users\\arpitkaran\\.agents\\skills\\hyperframes-registry",
+          "C:\\Users\\arpitkaran\\.gemini\\antigravity\\skills\\hyperframes-registry",
+          "C:\\Users\\arpitkaran\\.gemini\\config\\skills\\hyperframes-registry"
+        ]
+      },
+      {
+        "name": "media-use",
+        "locations": [
+          "C:\\Users\\arpitkaran\\.agents\\skills\\media-use",
+          "C:\\Users\\arpitkaran\\.gemini\\antigravity\\skills\\media-use",
+          "C:\\Users\\arpitkaran\\.gemini\\config\\skills\\media-use"
+        ]
+      },
+      {
+        "name": "remotion-best-practices",
+        "locations": [
+          "C:\\Users\\arpitkaran\\.agents\\skills\\remotion-best-practices",
+          "C:\\Users\\arpitkaran\\.gemini\\config\\skills\\remotion-best-practices",
+          "30+ agent home mirrors"
+        ]
+      }
+    ],
+    "overlapping_blender_skills_count": 56,
+    "mcp_servers": [
+      {
+        "name": "21st",
+        "type": "http",
+        "url": "https://21st.dev/api/mcp",
+        "auth_required": true,
+        "paid_service": true
+      }
+    ],
+    "plugins_installed": [
+      "android-cli-plugin",
+      "chrome-devtools-plugin",
+      "firebase",
+      "gemini-api",
+      "google-antigravity-sdk",
+      "modern-web-guidance-plugin",
+      "science"
+    ]
+  },
+  "existing_repositories": [
+    {
+      "name": "AI-Video-Studio",
+      "path": "D:\\Documents\\AI-Video-Studio",
+      "git": true,
+      "venv": "D:\\Documents\\AI-Video-Studio\\.venv",
+      "description": "Primary modular AI-assisted video editing studio: OpenTimelineIO, faster-whisper, OpenCV, SceneDetect, web_studio with Remotion 4.0.539, Adobe JSX scripts"
+    },
+    {
+      "name": "Antigravity-Lyric-Videos",
+      "path": "D:\\Documents\\Antigravity-Lyric-Videos",
+      "description": "Lyric video generation system with whisper.cpp 1.9.5 and ggml-large-v3 model (3.09 GB)"
+    },
+    {
+      "name": "Ai 3d Video Using Blender",
+      "path": "D:\\Documents\\Ai 3d Video Using Blender",
+      "description": "Blender automation, procedural 3D model generation and rendering project"
+    },
+    {
+      "name": "OpenVoice Local Synthesis",
+      "path": "D:\\AI\\OpenVoice",
+      "description": "Local zero-cost TTS and Voice Cloning engine using MeloTTS and OpenVoice V2 on CUDA"
+    },
+    {
+      "name": "FaceFusion Pinokio",
+      "path": "C:\\pinokio\\api\\facefusion-pinokio.git",
+      "description": "AI face swap and enhancement pipeline with TensorRT and CUDA execution"
+    },
+    {
+      "name": "omni Watermark remover 1080 / gemini-omini-watermark-remover",
+      "path": "D:\\Documents\\ALL Tools\\omni Watermark remover 1080",
+      "description": "Video watermark removal tool utilizing OpenCV and imageio-ffmpeg"
+    },
+    {
+      "name": "opencompress-video",
+      "path": "D:\\Desktop\\opencompress-video",
+      "description": "Video compression utility utilizing FFmpeg"
+    },
+    {
+      "name": "Caption Maker by Arpit / SRT Maker By Arpit",
+      "path": "D:\\Documents\\ALL Tools\\Caption Maker by Arpit",
+      "description": "Custom subtitle and caption generation tools"
+    }
+  ],
+  "paid_vs_free_audit": {
+    "strictly_free_local_ready": [
+      "Blender 5.2.3 LTS (All 56 3D/animation skills fully local)",
+      "FFmpeg 9.0.2 (All transcoding, filtering, NVENC GPU acceleration fully local)",
+      "Remotion 4.0.539 (Local code-driven video in web_studio)",
+      "whisper.cpp 1.9.5 + ggml-large-v3.bin (100% offline speech recognition)",
+      "OpenVoice V2 + MeloTTS (100% offline local TTS & voice cloning)",
+      "Adobe After Effects 2025 aerender CLI (Local rendering via JSX)",
+      "Adobe Premiere Pro 2025 (Local NLE timeline assembly via OpenTimelineIO / FCP7 XML)",
+      "Windows SAPI5 / OneCore Speech (100% offline fallback TTS)",
+      "OpenCV, SceneDetect, and NumPy (Local computer vision & cut detection)"
+    ],
+    "paid_or_cloud_dependent_skills": [
+      {
+        "skill": "fal-* (fal-audio, fal-generate, fal-image-edit, fal-platform, fal-upscale, fal-workflow)",
+        "reason": "Requires FAL_KEY and pay-per-second credit billing"
+      },
+      {
+        "skill": "stability-ai",
+        "reason": "Requires STABILITY_API_KEY and paid Stability API credits"
+      },
+      {
+        "skill": "videodb / videodb-skills",
+        "reason": "Requires VIDEO_DB_API_KEY and paid VideoDB cloud storage/transcription"
+      },
+      {
+        "skill": "runapi-cli",
+        "reason": "Requires RunAPI cloud account and payment token"
+      },
+      {
+        "skill": "modellix",
+        "reason": "Requires MODELLIX_API_KEY"
+      },
+      {
+        "skill": "azure-ai-voicelive-* / azure-speech-to-text-* / podcast-generation",
+        "reason": "Requires Azure Cognitive Services subscription and billing"
+      },
+      {
+        "skill": "21st MCP server",
+        "reason": "Requires 21st.dev paid subscription and API token"
+      }
+    ]
+  }
+}

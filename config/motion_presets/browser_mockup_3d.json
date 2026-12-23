@@ -1,0 +1,16 @@
+{
+  "preset_id": "browser_mockup_3d",
+  "name": "3D Perspective Browser Mockup Preset",
+  "geometry": {
+    "perspective_px": 1200,
+    "rotate_x_deg": 6.5,
+    "rotate_y_deg": -8.0,
+    "border_radius_px": 16,
+    "ambient_shadow": "0 24px 60px rgba(0, 0, 0, 0.45)"
+  },
+  "interactive_cursor": {
+    "speed_multiplier": 1.4,
+    "click_ring_expand_px": 32,
+    "click_ring_duration_ms": 220
+  }
+}

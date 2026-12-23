@@ -1,0 +1,27 @@
+{
+  "preset_id": "kinetic_typography",
+  "name": "Kinetic Typography Preset Suite",
+  "styles": {
+    "karaoke_bouncing_box": {
+      "active_bg_color": "#FFE600",
+      "active_text_color": "#000000",
+      "inactive_text_color": "#FFFFFF",
+      "stroke_px": 0.0,
+      "border_radius_px": 8,
+      "box_spring": { "damping": 12, "stiffness": 140, "mass": 0.7 }
+    },
+    "pop_in_overshoot": {
+      "initial_scale": 0.0,
+      "peak_scale": 1.15,
+      "settle_scale": 1.0,
+      "duration_frames": 4,
+      "spring": { "damping": 14, "stiffness": 120 }
+    },
+    "editorial_tracking_expand": {
+      "initial_tracking_px": 0.0,
+      "expanded_tracking_px": 1.5,
+      "fade_duration_ms": 60,
+      "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+    }
+  }
+}

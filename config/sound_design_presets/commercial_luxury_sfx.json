@@ -1,0 +1,20 @@
+{
+  "preset_id": "commercial_luxury_sfx",
+  "name": "Luxury Commercial Sound Design Suite",
+  "target_density_per_sec": 1.8,
+  "master_lufs": -20.0,
+  "sound_stems": {
+    "cinematic_bass_drops": {
+      "pool": ["deep_sub_drop_01.wav", "trailer_boom_02.wav"],
+      "gain_db": -8.0
+    },
+    "speed_ramp_whips": {
+      "pool": ["whip_whoosh_01.wav", "drone_pass_02.wav"],
+      "gain_db": -10.0
+    },
+    "camera_shutters": {
+      "pool": ["dslr_shutter_01.wav", "flash_charge_02.wav"],
+      "gain_db": -14.0
+    }
+  }
+}

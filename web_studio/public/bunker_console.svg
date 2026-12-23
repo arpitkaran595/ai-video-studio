@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="concreteWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#181B24"/>
+      <stop offset="100%" stop-color="#0E1017"/>
+    </linearGradient>
+    <linearGradient id="steelDesk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2D3342"/>
+      <stop offset="50%" stop-color="#3F475A"/>
+      <stop offset="100%" stop-color="#252A36"/>
+    </linearGradient>
+    <radialGradient id="scopeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.8"/>
+      <stop offset="70%" stop-color="#15803D" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#052E16" stop-opacity="0.9"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Bunker Concrete Background -->
+  <rect width="1080" height="1920" fill="url(#concreteWall)"/>
+
+  <!-- Observation Window (Upper-Right 300 to 750) -->
+  <g transform="translate(620, 260)">
+    <!-- Reinforced Window Frame -->
+    <rect width="400" height="480" rx="16" fill="#07090F" stroke="#374151" stroke-width="12"/>
+    <!-- Distant Night Sky through Glass -->
+    <rect x="12" y="12" width="376" height="456" rx="10" fill="#0A0E1A"/>
+    <!-- Distant Launch Pad Horizon Light -->
+    <line x1="12" y1="360" x2="388" y2="360" stroke="#1E293B" stroke-width="3"/>
+    <circle cx="200" cy="358" r="4" fill="#F59E0B"/>
+    <!-- Cross Glass Glare Reflection -->
+    <polygon points="12,12 180,12 80,468 12,468" fill="#FFFFFF" opacity="0.04"/>
+  </g>
+
+  <!-- Heavy Industrial 1963 Analog Launch Console (Lower Half Y: 980 to 1920) -->
+  <g transform="translate(60, 960)">
+    <!-- Main Console Slanted Housing -->
+    <polygon points="0,220 960,220 900,0 60,0" fill="url(#steelDesk)" stroke="#111827" stroke-width="8"/>
+    <!-- Base Cabinet -->
+    <rect x="0" y="220" width="960" height="740" fill="#1F2430" stroke="#111827" stroke-width="8"/>
+
+    <!-- Instrument Panel Left: Cathode Ray Oscilloscope -->
+    <g transform="translate(120, 40)">
+      <circle cx="80" cy="80" r="75" fill="#052E16" stroke="#4B5563" stroke-width="6"/>
+      <circle cx="80" cy="80" r="68" fill="url(#scopeGlow)"/>
+      <!-- Grid Reticle -->
+      <circle cx="80" cy="80" r="45" fill="none" stroke="#22C55E" stroke-width="1" opacity="0.4"/>
+      <line x1="15" y1="80" x2="145" y2="80" stroke="#22C55E" stroke-width="1" opacity="0.5"/>
+      <line x1="80" y1="15" x2="80" y2="145" stroke="#22C55E" stroke-width="1" opacity="0.5"/>
+      <!-- Green Sine Wave Signal -->
+      <path d="M 20 80 Q 50 40 80 80 T 140 80" fill="none" stroke="#86EFAC" stroke-width="3.5"/>
+    </g>
+
+    <!-- Instrument Panel Center: Round Galvanometer & Pressure Dials -->
+    <g transform="translate(360, 50)">
+      <!-- Dial 1 -->
+      <circle cx="60" cy="70" r="50" fill="#F9FAFB" stroke="#374151" stroke-width="5"/>
+      <text x="60" y="55" font-family="Courier, monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">PRESSURE</text>
+      <text x="60" y="100" font-family="Courier, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#DC2626">PSI x 100</text>
+      <!-- Dial 2 -->
+      <circle cx="200" cy="70" r="50" fill="#F9FAFB" stroke="#374151" stroke-width="5"/>
+      <text x="200" y="55" font-family="Courier, monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">IGNITION</text>
+      <text x="200" y="100" font-family="Courier, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">VOLTS</text>
+    </g>
+
+    <!-- Instrument Panel Right: Red Emergency Indicator Bulb -->
+    <g transform="translate(740, 70)">
+      <rect x="0" y="0" width="80" height="90" rx="8" fill="#111827" stroke="#374151" stroke-width="4"/>
+      <circle cx="40" cy="45" r="26" fill="#DC2626" stroke="#991B1B" stroke-width="3"/>
+      <text x="40" y="112" font-family="Courier, monospace" font-size="13" font-weight="bold" text-anchor="middle" fill="#E5E7EB">READY</text>
+    </g>
+
+    <!-- Knife Switch Base Plate (Center-Front for Character Interaction) -->
+    <g transform="translate(420, 260)">
+      <rect x="0" y="0" width="120" height="80" rx="6" fill="#111827" stroke="#4B5563" stroke-width="4"/>
+      <circle cx="60" cy="40" r="16" fill="#D97706" stroke="#78350F" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

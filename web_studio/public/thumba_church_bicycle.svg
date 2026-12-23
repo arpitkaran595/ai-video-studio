@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <!-- Archival Engraving Style Artwork -->
+  <!-- St. Mary Magdalene Church Silhouetted Architecture -->
+  <g fill="#2B241E" stroke="#2B241E" stroke-linejoin="round">
+    <!-- Church Main Hall Base -->
+    <path d="M 120 750 L 120 540 L 260 420 L 400 540 L 400 750 Z" fill="#E8DEC9" stroke="#2B241E" stroke-width="5"/>
+    <!-- Church Bell Tower (Center-Left) -->
+    <path d="M 220 420 L 220 220 L 300 220 L 300 420 Z" fill="#E2D4BC" stroke="#2B241E" stroke-width="5"/>
+    <!-- Belfry Roof & Cross -->
+    <polygon points="260,130 205,220 315,220" fill="#7A3E2D" stroke="#2B241E" stroke-width="4"/>
+    <line x1="260" y1="80" x2="260" y2="130" stroke="#2B241E" stroke-width="6"/>
+    <line x1="245" y1="95" x2="275" y2="95" stroke="#2B241E" stroke-width="5"/>
+    
+    <!-- Church Portal & Arched Windows -->
+    <path d="M 230 750 L 230 630 A 30 30 0 0 1 290 630 L 290 750 Z" fill="#3D3126"/>
+    <circle cx="260" cy="500" r="28" fill="#4A3F31" stroke="#2B241E" stroke-width="3"/>
+    
+    <!-- Coconut Palm Trees flanking church -->
+    <path d="M 80 750 Q 70 500 50 300" stroke="#4A3B2C" stroke-width="12" fill="none"/>
+    <path d="M 50 300 Q 20 260 -40 280 M 50 300 Q 40 240 10 210 M 50 300 Q 80 230 110 230 M 50 300 Q 100 270 140 290" 
+          stroke="#385437" stroke-width="8" stroke-linecap="round" fill="none"/>
+          
+    <path d="M 440 750 Q 450 480 470 280" stroke="#4A3B2C" stroke-width="12" fill="none"/>
+    <path d="M 470 280 Q 450 220 390 230 M 470 280 Q 490 210 530 210 M 470 280 Q 520 250 560 270" 
+          stroke="#385437" stroke-width="8" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Ground Line / Sandy Path -->
+  <line x1="0" y1="750" x2="900" y2="750" stroke="#2B241E" stroke-width="6"/>
+  <line x1="40" y1="765" x2="860" y2="765" stroke="#7A6852" stroke-width="2" stroke-dasharray="10,6"/>
+
+  <!-- The Legendary 1963 Bicycle Carrying Sounding Rocket Nosecone -->
+  <g transform="translate(420, 600)">
+    <!-- Rear Wheel -->
+    <circle cx="80" cy="110" r="55" fill="none" stroke="#2B241E" stroke-width="7"/>
+    <circle cx="80" cy="110" r="5" fill="#2B241E"/>
+    <!-- Spokes -->
+    <g stroke="#7A6852" stroke-width="1.5">
+      <line x1="80" y1="55" x2="80" y2="165"/>
+      <line x1="25" y1="110" x2="135" y2="110"/>
+      <line x1="41" y1="71" x2="119" y2="149"/>
+      <line x1="41" y1="149" x2="119" y2="71"/>
+    </g>
+
+    <!-- Front Wheel -->
+    <circle cx="280" cy="110" r="55" fill="none" stroke="#2B241E" stroke-width="7"/>
+    <circle cx="280" cy="110" r="5" fill="#2B241E"/>
+    <g stroke="#7A6852" stroke-width="1.5">
+      <line x1="280" y1="55" x2="280" y2="165"/>
+      <line x1="225" y1="110" x2="335" y2="110"/>
+      <line x1="241" y1="71" x2="319" y2="149"/>
+      <line x1="241" y1="149" x2="319" y2="71"/>
+    </g>
+
+    <!-- Diamond Frame Tubes -->
+    <line x1="80" y1="110" x2="160" y2="110" stroke="#2B241E" stroke-width="8"/> <!-- Chainstay -->
+    <line x1="80" y1="110" x2="140" y2="35" stroke="#2B241E" stroke-width="8"/>  <!-- Seatstay -->
+    <line x1="160" y1="110" x2="140" y2="35" stroke="#2B241E" stroke-width="8"/> <!-- Seat tube -->
+    <line x1="160" y1="110" x2="250" y2="30" stroke="#2B241E" stroke-width="8"/> <!-- Down tube -->
+    <line x1="140" y1="35" x2="250" y2="30" stroke="#2B241E" stroke-width="8"/>  <!-- Top tube -->
+    <line x1="250" y1="30" x2="280" y2="110" stroke="#2B241E" stroke-width="8"/> <!-- Fork -->
+    <!-- Handlebars & Seat -->
+    <path d="M 250 30 L 255 10 Q 250 -5 235 -2" stroke="#2B241E" stroke-width="6" fill="none"/>
+    <ellipse cx="135" cy="28" rx="18" ry="6" fill="#3D2B1F"/>
+
+    <!-- Rear Carrier Rack with Rocket Nosecone Payload -->
+    <rect x="40" y="35" width="80" height="8" fill="#524334"/>
+    
+    <!-- NIKE-APACHE SOUNDING ROCKET NOSECONE (Metallic Payload) -->
+    <!-- Strapped horizontally onto carrier -->
+    <g transform="translate(15, 10)">
+      <!-- Rocket Body Tube -->
+      <rect x="20" y="0" width="110" height="24" rx="2" fill="#E8E8EC" stroke="#2B241E" stroke-width="3"/>
+      <!-- Aerodynamic Cone -->
+      <polygon points="130,0 175,12 130,24" fill="#C5A059" stroke="#2B241E" stroke-width="3"/>
+      <!-- Sensor probe tip -->
+      <line x1="175" y1="12" x2="200" y2="12" stroke="#2B241E" stroke-width="3"/>
+      <!-- Fastening straps -->
+      <line x1="45" y1="-4" x2="45" y2="28" stroke="#8B2500" stroke-width="4"/>
+      <line x1="95" y1="-4" x2="95" y2="28" stroke="#8B2500" stroke-width="4"/>
+    </g>
+
+    <!-- Scientist Character Walking / Wheeling Bicycle -->
+    <g transform="translate(180, -70)">
+      <!-- Legs -->
+      <line x1="20" y1="100" x2="10" y2="175" stroke="#2B241E" stroke-width="9" stroke-linecap="round"/>
+      <line x1="30" y1="100" x2="45" y2="175" stroke="#2B241E" stroke-width="9" stroke-linecap="round"/>
+      <!-- Torso in 1960s Cotton White Shirt -->
+      <path d="M 10 100 L 15 35 L 42 35 L 40 100 Z" fill="#F8F8FA" stroke="#2B241E" stroke-width="4"/>
+      <!-- Left Arm to Handlebar -->
+      <path d="M 40 45 L 65 65 L 75 72" stroke="#2B241E" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <!-- Head with 1960s hair -->
+      <circle cx="28" cy="18" r="14" fill="#C99870" stroke="#2B241E" stroke-width="3"/>
+      <path d="M 16 16 Q 22 2 38 6 Q 42 16 38 22" fill="#2B241E"/>
+    </g>
+  </g>
+</svg>

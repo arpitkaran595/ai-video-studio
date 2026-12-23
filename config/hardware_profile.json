@@ -1,0 +1,82 @@
+{
+  "system": {
+    "os": "Windows 11 Pro 64-bit",
+    "processor": "Intel(R) Core(TM) i7-11700F @ 2.50GHz (8 cores, 16 logical threads)",
+    "installed_ram_gb": 32,
+    "system_drive_free_gb": 174,
+    "project_drive_free_gb": 280
+  },
+  "gpu": {
+    "model": "NVIDIA T400 4GB",
+    "architecture": "Turing (TU117)",
+    "total_vram_mb": 4096,
+    "vram_status": "DYNAMIC",
+    "vram_baseline_usage_notes": "Operating system and desktop apps consume ~1.5GB to ~1.8GB VRAM at baseline. Safe available VRAM is typically 2.0GB to 2.3GB. Heavy models (>2GB VRAM) must never run locally.",
+    "driver_version": "596.86",
+    "cuda_driver_version": "13.2",
+    "nvenc_support": {
+      "hardware_silicon_capable": true,
+      "current_driver_status": "INCOMPATIBLE_WITH_FFMPEG_9",
+      "issue": "FFmpeg 9.0.2 requires NVENC API 13.1 (NVIDIA driver 610.00+). Driver 596.86 provides NVENC API 13.0.",
+      "active_encoder_fallback": "libx264 (CPU)"
+    }
+  },
+  "runtime_tools": {
+    "detection_strategy": "Dynamic path resolution via PowerShell environment commands",
+    "verified_toolchain": {
+      "git": {
+        "variant": "MinGit",
+        "version_command": "git --version",
+        "verified_version": "2.56.0.windows.4",
+        "resolution_method": "Get-Command git"
+      },
+      "python": {
+        "variant": "CPython 64-bit",
+        "version_command": "python --version",
+        "verified_version": "3.12.10",
+        "resolution_method": "Get-Command python",
+        "project_virtualenv": ".venv/Scripts/python.exe"
+      },
+      "nodejs": {
+        "variant": "Node.js LTS (win-x64 portable)",
+        "version_command": "node --version",
+        "verified_version": "v24.20.0",
+        "resolution_method": "Get-Command node"
+      },
+      "npm": {
+        "variant": "npm CLI",
+        "version_command": "npm.cmd --version",
+        "verified_version": "11.19.0",
+        "resolution_method": "Get-Command npm.cmd",
+        "execution_note": "Use npm.cmd or npx.cmd in PowerShell when execution policies restrict .ps1 wrapper scripts"
+      },
+      "ffmpeg": {
+        "variant": "Gyan.dev Full Build",
+        "version_command": "ffmpeg -version",
+        "verified_version": "9.0.2",
+        "resolution_method": "Get-Command ffmpeg"
+      },
+      "ffprobe": {
+        "variant": "Gyan.dev Full Build",
+        "version_command": "ffprobe -version",
+        "verified_version": "9.0.2",
+        "resolution_method": "Get-Command ffprobe"
+      }
+    },
+    "adobe_host_installations": {
+      "premiere_pro": {
+        "detected_version": "25.2.3",
+        "install_dir": "C:\\Program Files\\Adobe\\Adobe Premiere Pro 2025"
+      },
+      "after_effects": {
+        "detected_version": "25.2.2",
+        "install_dir": "C:\\Program Files\\Adobe\\Adobe After Effects 2025\\Support Files",
+        "cli_renderer": "aerender.exe (verified 25.2.2x2)"
+      },
+      "media_encoder": {
+        "detected_version": "25.2.0",
+        "install_dir": "C:\\Program Files\\Adobe\\Adobe Media Encoder 2025"
+      }
+    }
+  }
+}

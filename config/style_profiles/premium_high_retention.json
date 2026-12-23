@@ -1,0 +1,91 @@
+{
+  "profile_id": "premium_high_retention",
+  "name": "Premium High-Retention Creator Mode",
+  "version": "1.0.0",
+  "description": "High-velocity, multi-layered editorial style modeled on Reference 1 & Reference 3. Features 3-layer holdout compositing, kinetic karaoke captions, motivated punch-ins, liquid glass cards, and dense synchronized sound design.",
+  "pacing": {
+    "target_avg_shot_duration_sec": 2.6,
+    "max_shot_duration_sec": 4.5,
+    "min_shot_duration_sec": 1.0,
+    "cuts_per_minute_target": 20.0,
+    "speech_tightening": {
+      "enabled": true,
+      "min_pause_to_trim_seconds": 0.30,
+      "breath_margin_seconds": 0.10,
+      "min_trim_duration_seconds": 0.10
+    },
+    "punch_in_zooms": {
+      "enabled": true,
+      "scale_factor": 1.25,
+      "target_word_stresses": ["nouns", "verbs", "numbers", "superlatives"],
+      "settle_micro_shake_px": 2.0
+    }
+  },
+  "typography": {
+    "font_family": "The Bold Font, Montserrat ExtraBold, sans-serif",
+    "font_weight": 900,
+    "font_size_pt": 62,
+    "casing": "UPPERCASE",
+    "placement_y_pct": 65.0,
+    "text_color": "#FFFFFF",
+    "highlight_color_primary": "#FFE600",
+    "highlight_color_secondary": "#00E5FF",
+    "outline_stroke_px": 7.0,
+    "outline_color": "#000000",
+    "animation_style": "KARAOKE_BOUNCE_BOX",
+    "words_per_batch": 3,
+    "scale_overshoot": 1.15
+  },
+  "motion_graphics": {
+    "compositing_mode": "THREE_LAYER_SANDWICH_HOLDOUT",
+    "enable_speaker_rvm_cutout": true,
+    "global_background_treatment": {
+      "enabled": true,
+      "luminance_multiplier": 0.74,
+      "blur_sigma": 2.0,
+      "fade_in_sec": 0.45,
+      "fade_out_sec": 0.44
+    },
+    "liquid_glass_cards": {
+      "enabled": true,
+      "bevel_width_px": 34,
+      "peak_displacement_px": 24.6,
+      "saturate_boost_pct": 180,
+      "substrate_tint_alpha": 0.22,
+      "fresnel_top_highlight_px": 1.5,
+      "lissajous_float": {
+        "amp_x_px": 3.2,
+        "amp_y_px": 4.2,
+        "freq_x_hz": 0.22,
+        "freq_y_hz": 0.27,
+        "tilt_deg": 0.65
+      }
+    },
+    "interstitials": {
+      "enabled": true,
+      "max_duration_sec": 1.4,
+      "min_interval_sec": 12.0
+    }
+  },
+  "sound_design": {
+    "target_sfx_density_per_sec": 1.6,
+    "master_loudness_lufs": -14.0,
+    "max_true_peak_dbfs": -1.0,
+    "loudness_range_lra": 2.2,
+    "events": {
+      "keyword_highlight": "sfx_text_click.wav",
+      "graphic_entrance": "sfx_pop_bubble.wav",
+      "camera_cut": "sfx_transition_whoosh.wav",
+      "interstitial_hit": "sfx_sub_impact.wav",
+      "numeric_highlight": "sfx_chime_coin.wav"
+    },
+    "music_ducking": {
+      "base_gain_db": -18.0,
+      "ducked_gain_db": -22.0,
+      "attack_ms": 15,
+      "release_ms": 250,
+      "spectral_carve_center_hz": 1800,
+      "spectral_carve_cut_db": -3.0
+    }
+  }
+}

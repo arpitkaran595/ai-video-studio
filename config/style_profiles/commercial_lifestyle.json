@@ -1,0 +1,65 @@
+{
+  "profile_id": "commercial_lifestyle",
+  "name": "Luxury Commercial & Lifestyle Mode",
+  "version": "1.0.0",
+  "description": "High-production luxury promo aesthetic modeled on Reference 2. Features cinematic drone B-roll integration, split-screen comparisons, gold editorial typography, speed ramping, and ambient melodic house sidechain mixing.",
+  "pacing": {
+    "target_avg_shot_duration_sec": 2.5,
+    "max_shot_duration_sec": 5.0,
+    "min_shot_duration_sec": 1.2,
+    "cuts_per_minute_target": 21.0,
+    "speech_tightening": {
+      "enabled": true,
+      "min_pause_to_trim_seconds": 0.40,
+      "breath_margin_seconds": 0.15,
+      "min_trim_duration_seconds": 0.15
+    },
+    "transitions": {
+      "speed_ramps_enabled": true,
+      "flash_cuts_on_drop_enabled": true,
+      "whip_pan_transitions_enabled": true
+    }
+  },
+  "typography": {
+    "font_family": "Proxima Nova Bold, Montserrat, sans-serif",
+    "font_weight": 700,
+    "font_size_pt": 54,
+    "casing": "UPPERCASE",
+    "placement_y_pct": 78.0,
+    "text_color": "#FFFFFF",
+    "highlight_color_primary": "#E8C888",
+    "highlight_color_secondary": "#F5C542",
+    "outline_stroke_px": 0.0,
+    "letter_spacing_expansion_px": 1.5,
+    "animation_style": "EDITORIAL_TRACKING_EXPAND",
+    "words_per_batch": 4
+  },
+  "motion_graphics": {
+    "split_screen_comparisons": {
+      "enabled": true,
+      "seam_color": "#E8C888",
+      "seam_width_px": 1.5
+    },
+    "floating_3d_property_pins": {
+      "enabled": true,
+      "style": "LUXURY_METALLIC_GOLD"
+    }
+  },
+  "sound_design": {
+    "target_sfx_density_per_sec": 1.8,
+    "master_loudness_lufs": -20.0,
+    "max_true_peak_dbfs": -1.0,
+    "loudness_range_lra": 3.5,
+    "events": {
+      "hook_drop": "sfx_cinematic_sub_drop.wav",
+      "speed_ramp": "sfx_whip_whoosh.wav",
+      "photo_cutaway": "sfx_camera_shutter.wav"
+    },
+    "music_ducking": {
+      "base_gain_db": -14.0,
+      "ducked_gain_db": -18.0,
+      "attack_ms": 20,
+      "release_ms": 300
+    }
+  }
+}
